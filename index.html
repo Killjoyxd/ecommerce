@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./comm.js" defer></script>
+    <title>Frontend Mentor | E-commerce product page</title>
+  </head>
+  <body>
+    <header>
+      <img src="./images/icon-close.svg" alt="close" class="close" />
+      <img src="./images/icon-menu.svg" alt="menu" class="menu" />
+      <img src="./images/logo.svg" alt="logo" class="logo" />
+      <div class="header1">
+        <nav>
+          <ul>
+            <li><a href="#">Collections</a></li>
+            <li><a href="#">Men</a></li>
+            <li><a href="#">Women</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="header2">
+        <div>
+          <img src="./images/icon-cart.svg" alt="cart" class="cartimg" />
+          <div class="dropdown">
+            <p class="dropdowncart">Cart</p>
+            <hr />
+            <p class="dropdown-title">Your Cart is Empty.</p>
+            <div class="cart-item">
+              <img
+                src="./images/image-product-1-thumbnail.jpg"
+                alt="cart img"
+                class="cart-img"
+              />
+              <div class="cart-title">
+                <p>Fall Limited Edition Sneakers</p>
+                <p class="cart-price">hhfhf</p>
+              </div>
+              <div>
+                <img
+                  src="./images/icon-delete.svg"
+                  alt="delete"
+                  class="delete"
+                />
+              </div>
+            </div>
+            <button class="checkout">Checkout</button>
+          </div>
+        </div>
+
+        <img src="./images/image-avatar.png" alt="avatar" class="avatar" />
+      </div>
+    </header>
+    <hr />
+
+    <main>
+      <section class="a1">
+        <div class="slides">
+          <img src="./images/image-product-1.jpg" alt="" class="img1" />
+          <img src="./images/image-product-2.jpg" alt="" class="img2" />
+          <img src="./images/image-product-3.jpg" alt="" class="img3" />
+          <img src="./images/image-product-4.jpg" alt="" class="img4" />
+        </div>
+        <img src="./images/icon-previous.svg" alt="previous" class="previous" />
+        <img src="./images/icon-next.svg" alt="next" class="next" />
+        <div class="imgs">
+          <img
+            src="./images/image-product-1-thumbnail.jpg"
+            alt=""
+            class="img"
+          />
+          <img
+            src="./images/image-product-2-thumbnail.jpg"
+            alt=""
+            class="img"
+          />
+          <img
+            src="./images/image-product-3-thumbnail.jpg"
+            alt=""
+            class="img"
+          />
+          <img
+            src="./images/image-product-4-thumbnail.jpg"
+            alt=""
+            class="img"
+          />
+        </div>
+        <div class="lightbox">
+          <div class="content">
+            <img
+              src="./images/icon-close.svg"
+              alt="cloxebtn"
+              class="lb-close"
+            />
+            <div class="lb-head">
+              <img
+                src="./images/icon-previous.svg"
+                alt="previous"
+                class="lb-prev"
+              />
+              <img
+                src="./images/image-product-1.jpg"
+                alt="pic1"
+                class="lb-pic"
+              />
+              <img src="./images/icon-next.svg" alt="next" class="lb-next" />
+            </div>
+            <div class="lb-thumb">
+              <img
+                src="images/image-product-1-thumbnail.jpg"
+                alt=""
+                class="thumbnail"
+              />
+              <img
+                src="images/image-product-2-thumbnail.jpg"
+                alt=""
+                class="thumbnail"
+              />
+              <img
+                src="images/image-product-3-thumbnail.jpg"
+                alt=""
+                class="thumbnail"
+              />
+              <img
+                src="images/image-product-4-thumbnail.jpg"
+                alt=""
+                class="thumbnail"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="a2">
+        <p class="snk-title">SNEAKER COMPANY</p>
+        <h1 class="snk-head">Fall Limited Edition Sneakers</h1>
+        <p class="snk-para">
+          These low-profile sneakers are your perfect casual wear companion.
+          Featuring a durable rubber outer sole, they’ll withstand everything
+          the weather can offer.
+        </p>
+        <div class="bottom">
+          <div class="price">
+            <p class="oldprice">$ <span id="special">125.00</span></p>
+            <p class="discount">50%</p>
+          </div>
+          <p class="newprice">$<span id="special1">250.00</span></p>
+          <div class="cart">
+            <div class="c1">
+              <img src="./images/icon-minus.svg" alt="minus" class="minus" />
+              <div class="input">1</div>
+              <img src="./images/icon-plus.svg" alt="plus" class="plus" />
+            </div>
+
+            <div class="c2">
+              <button class="cart-btn">
+                <img src="./images/icon-cart.svg" alt="cart" /> Add to cart
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- <footer class="attribution">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+      Coded by <a href="#">Your Name Here</a>.
+    </footer> -->
+  </body>
+</html>
+
